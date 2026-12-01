@@ -15,7 +15,9 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # TODO: Return to ubuntu-latest when the GHC bindists link without ld.gold.
+    # ubuntu-26.04 has no ld.gold, and the bindists pass -fuse-ld=gold.
+    runs-on: ubuntu-24.04
 
     strategy:
       matrix:

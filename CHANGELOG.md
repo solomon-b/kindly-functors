@@ -1,6 +1,7 @@
 # Revision history for kindly-functors
 
 ## Upcoming
+* Allow `hedgehog` 1.6 and 1.7.
 
 ## 0.2.0.0 -- 2026-07-26
 * Expand GHC support through 9.12. Bump nixpkgs, Cabal, and CI tooling.
